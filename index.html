@@ -3,21 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CRThinking — Applied LLM &amp; AI Engineering</title>
-  <meta name="description" content="CRThinking builds production-grade Large Language Model systems — fine-tuned local AI, voice agents and domain copilots that run where your data lives. Led by Ljupcho Shemov." />
+  <title>CRThinking — Private LLMs &amp; AI Voice Agents | Ljupcho Shemov</title>
+  <meta name="description" content="Custom fine-tuned LLMs, offline AI voice agents (incl. Macedonian) and domain copilots that run on your own hardware. Based in North Macedonia, led by Ljupcho Shemov." />
+  <meta name="author" content="Ljupcho Shemov" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ljupcho1982.github.io/crthinking/" />
 
   <!-- Open Graph / social preview -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="CRThinking" />
   <meta property="og:url" content="https://ljupcho1982.github.io/crthinking/" />
-  <meta property="og:title" content="CRThinking — Applied LLM &amp; AI Engineering" />
+  <meta property="og:title" content="CRThinking — Private LLMs &amp; AI Voice Agents" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:description" content="Bespoke, privately-owned LLM systems — fine-tuned local AI, offline voice agents and domain copilots. Built by Ljupcho Shemov." />
   <meta property="og:image" content="https://ljupcho1982.github.io/crthinking/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="CRThinking — Applied LLM & AI Engineering" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="CRThinking — Applied LLM &amp; AI Engineering" />
+  <meta name="twitter:title" content="CRThinking — Private LLMs &amp; AI Voice Agents" />
   <meta name="twitter:description" content="Bespoke, privately-owned LLM systems — fine-tuned local AI, offline voice agents and domain copilots. Built by Ljupcho Shemov." />
   <meta name="twitter:image" content="https://ljupcho1982.github.io/crthinking/assets/og-image.png" />
 
@@ -26,6 +30,73 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://ljupcho1982.github.io/crthinking/#business",
+        "name": "CRThinking",
+        "url": "https://ljupcho1982.github.io/crthinking/",
+        "logo": "https://ljupcho1982.github.io/crthinking/assets/logo.svg",
+        "image": "https://ljupcho1982.github.io/crthinking/assets/og-image.png",
+        "description": "Custom fine-tuned LLMs, offline AI voice agents (including Macedonian), domain copilots and private local AI deployments that run on your own hardware.",
+        "email": "ljupco.semov@gmail.com",
+        "telephone": "+38970983035",
+        "address": { "@type": "PostalAddress", "addressCountry": "MK" },
+        "areaServed": [ { "@type": "Country", "name": "North Macedonia" }, { "@type": "Place", "name": "Europe" } ],
+        "knowsLanguage": ["en", "mk"],
+        "founder": { "@id": "https://ljupcho1982.github.io/crthinking/#founder" },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "LLM projects",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom LLM fine-tuning (LoRA / QLoRA)" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI voice and phone agents, including Macedonian" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Domain copilots with RAG" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Local and private AI deployment" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Signal and data intelligence" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI strategy and prototyping" } }
+          ]
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://ljupcho1982.github.io/crthinking/#founder",
+        "name": "Ljupcho Shemov",
+        "jobTitle": "AI Engineer, Founder of CRThinking",
+        "worksFor": { "@id": "https://ljupcho1982.github.io/crthinking/#business" },
+        "sameAs": [
+          "https://www.linkedin.com/in/ljupcho-shemov-4a07161a/",
+          "https://github.com/ljupcho1982"
+        ],
+        "knowsAbout": ["LLM fine-tuning", "LoRA", "QLoRA", "Quantization", "Retrieval-augmented generation", "AI voice agents", "FastAPI", "React", "WPF .NET", "Local AI"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://ljupcho1982.github.io/crthinking/#website",
+        "url": "https://ljupcho1982.github.io/crthinking/",
+        "name": "CRThinking",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://ljupcho1982.github.io/crthinking/#business" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://ljupcho1982.github.io/crthinking/#faq",
+        "mainEntity": [
+          { "@type": "Question", "name": "Will my data stay private?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. CRThinking specialises in local and on-prem AI. Models can run fully offline on your own hardware, so nothing has to leave the building." } },
+          { "@type": "Question", "name": "Do I need expensive GPUs or cloud?", "acceptedAnswer": { "@type": "Answer", "text": "Often not. Models are fine-tuned and quantized to run on modest machines, even laptops, and the cloud is used only when it genuinely earns its place." } },
+          { "@type": "Question", "name": "What languages can the AI speak?", "acceptedAnswer": { "@type": "Answer", "text": "Multilingual by design, including Macedonian. Voice and text agents are tuned to your customers' actual language and tone." } },
+          { "@type": "Question", "name": "Do I own the result?", "acceptedAnswer": { "@type": "Answer", "text": "Completely. You keep the weights, the source code and the data. No vendor lock-in, no per-seat AI tax." } },
+          { "@type": "Question", "name": "How fast can we start?", "acceptedAnswer": { "@type": "Answer", "text": "A focused prototype can prove value in days. Email or call to scope it honestly, including whether an LLM is even the right tool." } }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <!-- Blade Runner atmosphere -->
@@ -68,7 +139,7 @@
         <div class="hero-copy reveal">
           <span class="pill"><span class="dot"></span> More human than human · Select AI engagements</span>
           <h1 class="hero-title">
-            Bespoke <span class="grad">intelligence</span>,
+            Private <span class="grad">LLMs &amp; AI voice agents</span>,
             built for the <span class="grad">few who demand more</span>.
           </h1>
           <p class="hero-sub">
@@ -81,9 +152,9 @@
             <a href="#solution" class="btn btn-ghost magnetic">See our approach</a>
           </div>
           <div class="hero-stats">
-            <div><strong data-count="6" data-suffix="">0</strong><span>Crafted AI systems</span></div>
-            <div><strong data-count="100" data-suffix="%">0</strong><span>Privately owned</span></div>
-            <div><strong data-count="4" data-suffix="">0</strong><span>Engagements / year</span></div>
+            <div><strong data-count="6" data-suffix="">6</strong><span>Crafted AI systems</span></div>
+            <div><strong data-count="100" data-suffix="%">100%</strong><span>Privately owned</span></div>
+            <div><strong data-count="4" data-suffix="">4</strong><span>Engagements / year</span></div>
           </div>
         </div>
 
