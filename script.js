@@ -54,6 +54,11 @@ document.querySelectorAll('[data-count]').forEach(el => statIO.observe(el));
       n.textContent.split(/(\s+)/).forEach(part => {
         if (part === '') return;
         if (/^\s+$/.test(part)) { out.appendChild(document.createTextNode(part)); return; }
+        // Keep punctuation glued to the word before it, so it never starts a new line
+        const prev = out.lastChild;
+        if (/^[.,;:!?…]+$/.test(part) && prev && prev.nodeType === 1) {
+          prev.appendChild(document.createTextNode(part)); return;
+        }
         const s = document.createElement('span'); s.className = 'word'; s.textContent = part;
         out.appendChild(s); units.push(s);
       });
