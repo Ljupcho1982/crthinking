@@ -157,7 +157,7 @@ main{position:relative;z-index:1}
   background:linear-gradient(180deg,rgba(230,201,143,.08),transparent);margin-bottom:28px}
 .pill .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold);animation:pulse 2.2s infinite}
 @keyframes pulse{50%{opacity:.35;transform:scale(.8)}}
-.hero-title{font-size:clamp(2.2rem,4.7vw,4rem);font-weight:500;line-height:1.06;margin-bottom:24px}
+.hero-title{font-size:clamp(2.2rem,4.7vw,4rem);font-weight:500;line-height:1.06;margin-bottom:24px;text-wrap:balance}
 .hero-title .grad{font-style:italic}
 .hero-title .word{display:inline-block;opacity:0;transform:translateY(16px);filter:blur(7px);
   transition:opacity .65s ease,transform .65s cubic-bezier(.16,1,.3,1),filter .65s ease}
@@ -351,6 +351,7 @@ main{position:relative;z-index:1}
 .cf-status.sending{color:var(--cyan)}
 .cf-status.ok{color:#46f0a0;text-shadow:0 0 12px rgba(70,240,160,.5)}
 .cf-status.err{color:var(--violet)}
+.cf-note{font-size:.8rem;text-align:center;opacity:.65;margin:0}
 @media(max-width:560px){.cf-row{grid-template-columns:1fr}}
 
 /* ===== Footer ===== */

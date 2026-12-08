@@ -1,0 +1,20 @@
+# CRThinking
+
+> One-person applied LLM and AI engineering practice in North Macedonia, run by Ljupcho Shemov. Private LLMs that run on the client's own hardware, offline voice agents in Macedonian and English, and LoRA/QLoRA fine-tuning. Every system follows one rule: the model proposes, deterministic code checks, a human approves.
+
+Location: North Macedonia. Works remotely with clients in Europe.
+Languages: Macedonian, English.
+
+## Services
+- [Custom LLM fine-tuning](https://ljupcho1982.github.io/crthinking/#capabilities): LoRA/QLoRA pipelines, dataset curation and evaluation, quantization for modest hardware.
+- [AI voice and phone agents](https://ljupcho1982.github.io/crthinking/#capabilities): offline voice agents that answer calls and book appointments, including in Macedonian. They disclose that they are AI and hand over to a person.
+- [Domain copilots](https://ljupcho1982.github.io/crthinking/#capabilities): desktop and web copilots with retrieval over the client's documents.
+- [Local and private AI](https://ljupcho1982.github.io/crthinking/#capabilities): on-premise deployments, no data leaving the building.
+
+## Work
+- [Selected projects](https://ljupcho1982.github.io/crthinking/#work): At Your Service (offline Macedonian voice agent), EVForge, SkyForge, Drone Designer.
+
+## Optional
+- [Honest by design](https://ljupcho1982.github.io/crthinking/#honest)
+- [FAQ](https://ljupcho1982.github.io/crthinking/#faq)
+- [Contact](https://ljupcho1982.github.io/crthinking/#contact)

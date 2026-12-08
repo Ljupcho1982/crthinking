@@ -68,11 +68,11 @@ document.querySelectorAll('[data-count]').forEach(el => statIO.observe(el));
   units.forEach((w, i) => setTimeout(() => w.classList.add('lit'), 120 + i * 85));
 })();
 
-/* Footer "tears in rain" typewriter */
+/* Footer tagline typewriter */
 (function () {
   const el = document.getElementById('tears');
   if (!el) return;
-  const line = '“All those moments will be lost in time, like tears in rain.”';
+  const line = 'Built quietly. Runs locally. Answers to you.';
   if (reduce) { el.textContent = line; return; }
   const obs = new IntersectionObserver((es) => {
     if (!es[0].isIntersecting) return;
